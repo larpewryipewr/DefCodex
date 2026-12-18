@@ -1,0 +1,21 @@
+{
+  "name": "defcodex",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "defcodex": "index.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "7.8.6",
+    "@openai/codex": "0.179.0"
+  }
+}
